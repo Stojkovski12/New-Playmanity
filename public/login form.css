@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("https://i.pinimg.com/originals/6d/c9/2b/6dc92bd1cf3fdf9386315675598c7e31.jpg")
+        center / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* container */
+.login-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* login card */
+.login-box {
+    background: rgba(15, 15, 15, 0.9);
+    padding: 45px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 25px 55px rgba(0,0,0,0.8);
+    backdrop-filter: blur(4px);
+}
+
+.login-box h1 {
+    color: #fff;
+    font-size: 34px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    border: none;
+    background: #1e1e1e;
+    color: #fff;
+    font-size: 15px;
+}
+
+.login-box input::placeholder {
+    color: #888;
+}
+
+.login-box input:focus {
+    outline: 2px solid #ffb400;
+}
+
+/* BIG login button */
+.login-btn {
+    width: 100%;
+    padding: 18px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #ffb400, #ff7a00);
+    border: none;
+    border-radius: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #111;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(255,180,0,0.55);
+}
+
+.small-text {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #888;
+}

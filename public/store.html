@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Гејмерска | Продавница</title>
+  <meta name="description" content="This is the description">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style12.css" />
+<script src="store.js" defer></script>
+
+</head>
+
+<body>
+  <header class="main-header">
+    <nav class="main-nav nav">
+      <ul>
+        <li><a href="index1.html">Почетна</a></li>
+        <li><a href="store.html">Продавница</a></li>
+        <li><a href="about.html">За Нас</a></li>
+      </ul>
+    </nav>
+    <h1 class="band-name band-name-large">Playmanity</h1>
+  </header>
+
+  <!-- GAMES (loaded from API) -->
+  <section class="container content-section">
+    <h2 class="section-header">Игри</h2>
+    <div class="shop-items" id="games-list"></div>
+  </section>
+
+  <!-- CONSOLES (loaded from API) -->
+  <section class="container content-section">
+    <h2 class="section-header">Конзоли</h2>
+    <div class="shop-items" id="consoles-list"></div>
+  </section>
+
+  <!-- CART -->
+  <section class="container content-section">
+    <h2 class="section-header">CART</h2>
+
+    <div class="cart-row">
+      <span class="cart-item cart-header cart-column">Производ</span>
+      <span class="cart-price cart-header cart-column">Цена</span>
+      <span class="cart-quantity cart-header cart-column">Kвантитет</span>
+    </div>
+
+    <!-- ✅ Cart starts empty (important) -->
+    <div class="cart-items"></div>
+
+    <div class="cart-total">
+      <strong class="cart-total-title">Вкупно</strong>
+      <span class="cart-total-price">$0</span>
+    </div>
+
+    <a href="https://www.paypal.com/mk/signin">
+      <button class="btn btn-primary btn-purchase" type="button">Купи</button>
+    </a>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container main-footer-container">
+      <h3 class="band-name">Playmanity Ltd. – Гејмерска Продавница</h3>
+
+      <ul class="nav footer-nav">
+        <li>
+          <a href="https://www.youtube.com" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/2560px-YouTube_full-color_icon_%282017%29.svg.png" alt="YouTube">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.tiktok.com/en/" target="_blank">
+            <img src="https://freepnglogo.com/images/all_img/tik-tok-png-logo-dad7.png" alt="TikTok">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/04/Facebook_f_logo_%282021%29.svg/1200px-Facebook_f_logo_%282021%29.svg.png" alt="Facebook">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

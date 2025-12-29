@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playmanity | Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="login form.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <form class="login-box" id="loginForm" onsubmit="return validate()">
+      <h1>Playmanity</h1>
+      <p class="subtitle">Enter the gaming universe</p>
+
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+
+      <button type="submit" class="login-btn">LOGIN</button>
+
+      <!-- hidden redirect -->
+      <a id="goIndex" href="index1.html" style="display:none;"></a>
+
+      <p class="small-text">© 2025 Playmanity Ltd.</p>
+    </form>
+  </div>
+
+  <script src="validate.js"></script>
+</body>
+</html>
