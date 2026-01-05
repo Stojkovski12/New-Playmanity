@@ -1,0 +1,111 @@
+[
+  {
+    "id": "g1",
+    "title": "Call of Duty: Black Ops 7",
+    "price": 69.99,
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2119/0e5bd9c98da8bbb6a35bec372b40dcb15093a50970c3b478.jpg",
+    "category": "games"
+  },
+  {
+    "id": "g2",
+    "title": "God of War Ragnarok",
+    "price": 59.99,
+    "image": "https://culturedvultures.com/wp-content/uploads/2022/03/image_2022-03-11_103735-803x452.jpg",
+    "category": "games"
+  },
+  {
+    "id": "g3",
+    "title": "EA Sports FC 26",
+    "price": 59.99,
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1617/2e757ffb0a6bb4b91af84db64e0183d725e56e5354f45eba.png",
+    "category": "games"
+  },
+  {
+    "id": "g4",
+    "title": "Elden Ring",
+    "price": 59.99,
+    "image": "https://www.trustedreviews.com/wp-content/uploads/sites/54/2021/11/Elden-Ring-Key-Art-e1637061164566.jpg",
+    "category": "games"
+  },
+  {
+    "id": "c1",
+    "title": "PS5",
+    "price": 549.99,
+    "image": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-slim-disc-console-featured-hardware-image-block-02-en-15nov23?$1600px$",
+    "category": "consoles"
+  },
+  {
+    "id": "c2",
+    "title": "Xbox Series X",
+    "price": 499.99,
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2020/09/XSX_XSS_Design_HERO.jpg",
+    "category": "consoles"
+  },
+  
+{
+  "id": "c3",
+  "title": "Nintendo Switch OLED",
+  "price": 349.99,
+  "image": "https://content.abt.com/media/images/products/BDP_Images/nintendo-switch-oled-115461-front.jpg",
+  "category": "consoles"
+},
+  {
+    "id": "g5",
+    "title": "Dying Light 2 Stay Human",
+    "price": 59.99,
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/6d/Dying_Light_2_cover_art.jpg",
+    "category": "games"
+  },
+  {
+    "id": "g6",
+    "title": "Horizon Forbidden West",
+    "price": 69.99,
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/69/Horizon_Forbidden_West_cover_art.jpg",
+    "category": "games"
+  },
+  {
+    "id": "g7",
+    "title": "Cyberpunk 2077",
+    "price": 49.99,
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg",
+    "category": "games"
+  },
+  {
+    "id": "g8",
+    "title": "Red Dead Redemption 2",
+    "price": 39.99,
+    "image": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg",
+    "category": "games"
+  }
+  ,
+{
+  "id": "g9",
+  "title": "Grand Theft Auto V",
+  "price": 39.99,
+  "image": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
+  "category": "games"
+},
+{
+  "id": "g10",
+  "title": "The Last of Us Part II",
+  "price": 49.99,
+  "image": "https://media.gq-magazine.co.uk/photos/65aa84391d032c3830093eb5/master/pass/the-last-of-us-part-ii-remastered-blogroll-1705535028411.jpg",
+  "category": "games"
+}
+,
+{
+  "id": "g11",
+  "title": "Halo Infinite",
+  "price": 39.99,
+  "image": "https://upload.wikimedia.org/wikipedia/en/1/14/Halo_Infinite.png",
+  "category": "games"
+},
+{
+  "id": "g12",
+  "title": "Mortal Kombat 11",
+  "price": 29.99,
+  "image": "https://upload.wikimedia.org/wikipedia/en/7/7e/Mortal_Kombat_11_cover_art.png",
+  "category": "games"
+}
+
+]

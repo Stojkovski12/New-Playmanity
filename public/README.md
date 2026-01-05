@@ -1,67 +1,45 @@
-# Playmanity – Gaming Store Web Application (API-based)
+# Playmanity Gaming Store (React + TypeScript + API)
 
-## Project Overview
-Playmanity is a web-based gaming store application that demonstrates the use of a **server-side API** to deliver dynamic content to a frontend website.  
-The main goal of the project is to show how a product catalog can be **retrieved from a server (API)** instead of being hardcoded, and how basic **CRUD operations** and **authentication** can be implemented.
-
-The project follows a **client–server architecture**, where:
-- The frontend (HTML/CSS/JavaScript) consumes data from the API
-- The backend (Node.js + Express) exposes REST endpoints
+**Student:** Andrej Stojkovski  
+**Course:** Internet Programming (Frontend Development)  
+**Project:** Playmanity — Gaming Store Web Application  
+**Tech:** React (Vite) + TypeScript + React Router + TailwindCSS + Node/Express API
 
 ---
 
-## Project Goals
-- Implement a **real REST API**
-- Load the product catalog dynamically from the server
-- Demonstrate **CRUD operations** (Create, Read, Update, Delete)
-- Implement a simple **login system**
-- Separate frontend and backend logic
-- Follow REST principles using JSON over HTTP
+## Overview
+
+Playmanity is a modern single-page web application (SPA) for a gaming store.  
+It uses **component-based architecture**, **client-side routing**, **state management**, and **real async API communication**.
+
+The backend is a Node.js/Express REST API that provides:
+- Product catalog (JSON)
+- Session-based authentication (cookies)
+- Protected endpoints for CRUD actions (admin)
+
+The frontend is built with React + TypeScript and consumes the API through services.
 
 ---
 
-## Technologies Used
-- **Node.js**
-- **Express.js**
-- **HTML / CSS / JavaScript**
-- **Fetch API**
-- **express-session** (authentication)
-- **JSON file storage** (products.json)
+## Features (Modern Frontend Requirements)
 
----
+✅ **Component-based architecture**  
+- `Layout`, `ProductCard`, `ProtectedRoute` and page components.
 
-## Application Features
+✅ **Client-side routing (SPA)**  
+- React Router routes: `/login`, `/home`, `/store`, `/about`
 
-### Frontend
-- Login page
-- Home page
-- Store page
-- Shopping cart
-- Dynamic product rendering from API
+✅ **State management patterns**  
+- React state for cart, products, loading/error states, toast notifications.
 
-### Backend (API)
-- Authentication (login/logout)
-- Product catalog API
-- CRUD operations on products
-- Session-based authorization
+✅ **Modern async handling**  
+- `async/await`, error handling, real HTTP requests to the API.
 
----
-
-## API Endpoints
-
-### Authentication
-- `POST /api/login` – Login with username and password
-- `POST /api/logout` – Logout
-- `GET /api/me` – Get current logged-in user
-
-### Products (CRUD)
-- `GET /api/products` – Get all products
-- `GET /api/products/:id` – Get one product
-- `POST /api/products` – Create product (admin only)
-- `PUT /api/products/:id` – Update product (admin only)
-- `DELETE /api/products/:id` – Delete product (admin only)
-
-All data is exchanged in **JSON format**.
+✅ **Authentication using API + sessions**  
+- Login calls `/api/login`  
+- Session check calls `/api/me`  
+- Logout calls `/api/logout`  
+- Protected pages require a valid server session cookie.
 
 ---
 
